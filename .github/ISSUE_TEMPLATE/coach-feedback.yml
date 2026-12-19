@@ -1,0 +1,54 @@
+name: פידבק על המאמן (SUPER+ Coach)
+description: ספרו לנו איך המאמן עזר — או איפה הוא פספס. כל פידבק עוזר לנו לשפר אותו.
+title: "[פידבק] "
+labels: ["feedback", "coach"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        תודה שאתם עוזרים לנו לשפר את מאמן ה-SUPER+ 🙏
+        מלאו מה שרלוונטי — אין חובה למלא הכל.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: על איזה כלי דיברתם עם המאמן?
+      options:
+        - Super VTTM
+        - Super Gantt
+        - Super Dim View
+        - תכנון אג'ילי באופן כללי
+        - אחר / לא בטוח
+    validations:
+      required: false
+  - type: textarea
+    id: asked
+    attributes:
+      label: מה שאלתם את המאמן?
+      placeholder: "למשל: רציתי לדעת אם אנחנו מספקים ערך בקצב טוב..."
+    validations:
+      required: false
+  - type: textarea
+    id: answered
+    attributes:
+      label: מה הוא ענה?
+      description: אפשר להדביק את התשובה או לתמצת אותה.
+    validations:
+      required: false
+  - type: dropdown
+    id: helpful
+    attributes:
+      label: עד כמה זה עזר?
+      options:
+        - עזר מאוד
+        - עזר חלקית
+        - לא עזר
+        - הטעה / היה שגוי
+    validations:
+      required: false
+  - type: textarea
+    id: missing
+    attributes:
+      label: מה חסר, שגוי, או היה יכול להיות טוב יותר?
+      placeholder: "מה הייתם רוצים שהמאמן יידע או יעשה אחרת?"
+    validations:
+      required: false
