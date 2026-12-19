@@ -1,4 +1,4 @@
-# super-plus-master-skill
+# super-agent-skill
 
 A single **Agent Skill** that turns an AI agent into the **SUPER+ planning coach** —
 a coach for using the SUPER+ widget suite (the Team Swarm AI app for monday.com) and
