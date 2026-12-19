@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Super VTTM — מבט מהיר</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Yeseva+One&family=Gruppo&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#1b2a4a; --muted:#5a6472; --line:#e6e9f0; --bg:#f6f8fc; --card:#fff;
+    --brand1:#0073ea; --brand2:#00c2ff; --accent:#00854d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Figtree,system-ui,"Segoe UI",Arial,sans-serif;color:var(--ink);
+       background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+
+  header{background:#fff;border-bottom:1px solid var(--line);padding:26px 0;margin-bottom:34px}
+  .head-in{max-width:900px;margin:0 auto;padding:0 20px;direction:ltr;
+           display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:inline-flex;align-items:center;gap:10px}
+  .badge{width:46px;height:46px;padding:5px;border-radius:11px;flex:none;
+         background:linear-gradient(135deg,#0073ea 0%,#00c2ff 100%)}
+  .badge svg{width:100%;height:100%;display:block}
+  .wm{font-family:'Gruppo',sans-serif;font-weight:700;font-size:32px;line-height:1;
+      color:#323338;white-space:nowrap}
+  .wm .dots{margin-right:.12em;letter-spacing:-.05em}
+  header .sub{direction:rtl;font-size:15px;color:var(--muted);text-align:left;white-space:nowrap}
+
+  .intro{background:var(--card);border:1px solid var(--line);border-radius:16px;
+         padding:20px 22px;margin-bottom:30px;font-size:16px}
+  .intro b{color:var(--brand1)}
+
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;
+          overflow:hidden;margin-bottom:26px;box-shadow:0 2px 10px rgba(27,42,74,.04);
+          scroll-margin-top:18px}
+  .sec-head{padding:18px 22px 10px}
+  .sec-head h2{margin:0;font-size:21px;font-weight:800}
+  .shot{margin:0;background:#fbfcfe;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+        padding:16px;text-align:center}
+  .shot img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);
+            cursor:zoom-in;box-shadow:0 4px 16px rgba(27,42,74,.08)}
+  .notes{padding:16px 22px 20px;display:grid;gap:10px}
+  .note{display:flex;gap:10px;align-items:flex-start}
+  .tag{flex:none;font-size:12px;font-weight:800;color:#fff;border-radius:999px;
+       padding:3px 11px;margin-top:3px}
+  .tag.see{background:var(--brand1)} .tag.focus{background:var(--accent)}
+  .note p{margin:0;font-size:15.5px;color:#2b3550}
+
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
+  footer a{color:var(--brand1);text-decoration:none}
+
+  #lb{position:fixed;inset:0;background:rgba(10,18,35,.82);display:none;
+      align-items:center;justify-content:center;padding:28px;cursor:zoom-out;z-index:50}
+  #lb.on{display:flex} #lb img{max-width:100%;max-height:100%;border-radius:10px;
+      box-shadow:0 20px 60px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+<header>
+  <div class="head-in">
+    <span class="brand">
+      <span class="badge">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <text x="16" y="17" text-anchor="middle" dominant-baseline="central" font-family="'Yeseva One', serif" font-size="38" font-weight="700" fill="#ffffff">S</text>
+          <g stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1.2)">
+            <path d="M4.5 24.5 L11 19 L19 14 L26.5 8.5" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4.4" />
+            <path d="M4.5 24.5 L11 19 L19 14 L26.5 8.5 L27.8 7.4" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4.4" />
+            <path d="M4.5 24.5 L11 19 L19 14 L26.5 8.5 L27.8 7.4" fill="none" stroke="#0073ea" stroke-width="2.6" />
+            <path d="M27.8 7.4 L24.2 8.2 L26.4 11 Z" fill="#0073ea" stroke="#0073ea" stroke-width="0.6" />
+            <circle cx="11" cy="19" r="2.1" fill="#ffffff" />
+            <circle cx="11" cy="19" r="1.15" fill="#ffd43b" />
+            <circle cx="19" cy="14" r="2.1" fill="#ffffff" />
+            <circle cx="19" cy="14" r="1.15" fill="#4ade80" />
+          </g>
+        </svg>
+      </span>
+      <span class="wm"><span class="dots"><span style="color:#ffd43b">:</span><span style="color:#4ade80">:</span><span style="color:#ef4444">:</span></span>Super VTTM</span>
+    </span>
+    <span class="sub">מבט מהיר — מה רואים בכלי, ועל מה הדגש</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="intro">
+    <b>Super VTTM</b> (Value Time To Market) מודד את <b>זרימת-הערך</b>: כמה זמן לוקח לערך
+    להגיע לשוק, מה סופק מול מה שתוכנן, ולאן זה הולך (חיזוי). למטה — שלוש נקודות-מבט על הכלי.
+  </div>
+
+  <section id="overview">
+    <div class="sec-head"><h2>מבט-על</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/overview.png" alt="מבט-על של Super VTTM" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p>הדשבורד כולו: שורת ה-KPIs למעלה, ומתחתיה המדדים והגרפים של זמן-עד-שוק.</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>תמונת-על של זרימת-הערך במסך אחד — כמה סופק, מול מה שתוכנן, ולאן זה מתקדם.</p></div>
+    </div>
+  </section>
+
+  <section id="kpis">
+    <div class="sec-head"><h2>שורת ה-KPIs</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/kpi-row.png" alt="שורת ה-KPIs של Super VTTM" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p>שורת ה-KPIs: <b>התפלגות</b> של אספקה מול תכנון — כמה נמסר, כמה נותר, מה צפוי.</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>לא מספר יחיד אלא התפלגות — ככה רואים אם מספקים ערך בקצב טוב, לא רק "כמה".</p></div>
+    </div>
+  </section>
+
+  <section id="cubes">
+    <div class="sec-head"><h2>קוביות המדדים</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/metric-cubes.png" alt="קוביות מינימום/חציון/ממוצע/מקסימום" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p>קוביות <b>מינימום / חציון / ממוצע / מקסימום</b> של זמן-עד-שוק, עם הפריט הקונקרטי שמאחורי כל ערך.</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>החציון והזנב (max) מספרים את סיפור-הזרימה האמיתי — לא הממוצע; וכל קובייה חושפת מי הפריט מאחוריה.</p></div>
+    </div>
+  </section>
+
+  <footer>SUPER+ · Super VTTM — <a href="https://github.com/avi-the-coach/super-agent-skill">super-agent-skill</a></footer>
+</div>
+
+<div id="lb"><img src="" alt="" /></div>
+<script>
+  const lb=document.getElementById('lb'),lbImg=lb.querySelector('img');
+  document.querySelectorAll('.shot img').forEach(img=>img.addEventListener('click',()=>{
+    lbImg.src=img.src;lb.classList.add('on');
+  }));
+  lb.addEventListener('click',()=>lb.classList.remove('on'));
+  addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
