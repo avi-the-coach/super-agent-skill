@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sprint Velocity — מבט מהיר</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Yeseva+One&family=Gruppo&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#1b2a4a; --muted:#5a6472; --line:#e6e9f0; --bg:#f6f8fc; --card:#fff;
+    --brand1:#0073ea; --brand2:#00c2ff; --accent:#00854d;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Figtree,system-ui,"Segoe UI",Arial,sans-serif;color:var(--ink);
+       background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 80px}
+
+  header{background:#fff;border-bottom:1px solid var(--line);padding:26px 0;margin-bottom:34px}
+  .head-in{max-width:900px;margin:0 auto;padding:0 20px;direction:ltr;
+           display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:inline-flex;align-items:center;gap:10px}
+  .badge{width:46px;height:46px;padding:5px;border-radius:11px;flex:none;
+         background:linear-gradient(135deg,#0073ea 0%,#00c2ff 100%)}
+  .badge svg{width:100%;height:100%;display:block}
+  .wm{font-family:'Gruppo',sans-serif;font-weight:700;font-size:32px;line-height:1;
+      color:#323338;white-space:nowrap}
+  .wm .dots{margin-right:.12em;letter-spacing:-.05em}
+  header .sub{direction:rtl;font-size:15px;color:var(--muted);text-align:left;white-space:nowrap}
+
+  .intro{background:var(--card);border:1px solid var(--line);border-radius:16px;
+         padding:20px 22px;margin-bottom:30px;font-size:16px}
+  .intro b{color:var(--brand1)}
+
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;
+          overflow:hidden;margin-bottom:26px;box-shadow:0 2px 10px rgba(27,42,74,.04);
+          scroll-margin-top:18px}
+  .sec-head{padding:18px 22px 10px}
+  .sec-head h2{margin:0;font-size:21px;font-weight:800}
+  .shot{margin:0;background:#fbfcfe;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+        padding:16px;text-align:center}
+  .shot img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);
+            cursor:zoom-in;box-shadow:0 4px 16px rgba(27,42,74,.08)}
+  .notes{padding:16px 22px 20px;display:grid;gap:10px}
+  .note{display:flex;gap:10px;align-items:flex-start}
+  .tag{flex:none;font-size:12px;font-weight:800;color:#fff;border-radius:999px;
+       padding:3px 11px;margin-top:3px}
+  .tag.see{background:var(--brand1)} .tag.focus{background:var(--accent)}
+  .note p{margin:0;font-size:15.5px;color:#2b3550}
+
+  footer{color:var(--muted);font-size:13px;text-align:center;margin-top:36px}
+  footer a{color:var(--brand1);text-decoration:none}
+
+  #lb{position:fixed;inset:0;background:rgba(10,18,35,.82);display:none;
+      align-items:center;justify-content:center;padding:28px;cursor:zoom-out;z-index:50}
+  #lb.on{display:flex} #lb img{max-width:100%;max-height:100%;border-radius:10px;
+      box-shadow:0 20px 60px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+<header>
+  <div class="head-in">
+    <span class="brand">
+      <span class="badge">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <text x="16" y="17" text-anchor="middle" dominant-baseline="central" font-family="'Yeseva One', serif" font-size="38" font-weight="700" fill="#ffffff">S</text>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 1.5)">
+            <path d="M3 6.5 L7.3 10.2 L11.7 9.2 L16 15.5" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4.4" />
+            <path d="M16 15.5 L20.3 21 L24.7 20 L29 28.5 M16 15.5 L20.8 13.5 L25.6 14.3 L30.5 12" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2.8" stroke-dasharray="0.01 2.4" />
+            <path d="M3 6.5 L7.3 10.2 L11.7 9.2 L16 15.5" stroke="#0073ea" stroke-width="2.6" />
+            <path d="M16 15.5 L20.3 21 L24.7 20 L29 28.5" stroke="#00854d" stroke-width="1.8" stroke-dasharray="0.01 2.4" />
+            <path d="M16 15.5 L20.8 13.5 L25.6 14.3 L30.5 12" stroke="#d83a52" stroke-width="1.8" stroke-dasharray="0.01 2.4" />
+            <circle cx="16" cy="15.5" r="2.1" fill="#ffffff" />
+            <circle cx="16" cy="15.5" r="1.1" fill="#0073ea" />
+          </g>
+        </svg>
+      </span>
+      <span class="wm"><span class="dots"><span style="color:#ffd43b">:</span><span style="color:#4ade80">:</span><span style="color:#ef4444">:</span></span>Sprint Velocity</span>
+    </span>
+    <span class="sub">מבט מהיר — מה רואים בכלי, ועל מה הדגש</span>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="intro">
+    <b>Sprint Velocity</b> הוא <b>burndown וחיזוי-velocity</b> לספרינט — "See the trend, land the
+    sprint". הוא מראה כמה עבודה נותרה לאורך הספרינט, ו<b>חוזה אם תנחת בזמן</b>. למטה — שלוש נקודות-מבט על הכלי.
+  </div>
+
+  <section id="overview">
+    <div class="sec-head"><h2>גרף ה-Burndown</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/sprint-velocity/assets/overview.png" alt="גרף ה-burndown של Sprint Velocity" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p><b>Actual</b> (כחול) מול <b>Ideal</b> (אפור מקווקו) ו-<b>Forecast</b>, עם קו-"היום", הצללת-סופ"ש ובורר-ספרינט.</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>המרחק בין הכחול לאפור הוא הפער מהתוכנית — שלושת הקווים במבט אחד.</p></div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="sec-head"><h2>שורת המדדים</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/sprint-velocity/assets/stats.png" alt="שורת המדדים של Sprint Velocity" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p><b>Story Points</b> (total/done/left/progress/<b>velocity ליום</b>) ו-<b>Items</b>, כולל <b>No-points</b> (כתום).</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>ה-Velocity ליום הוא מנוע-החיזוי; No-points = עבודה בלי אומדן, שלא נספרת ב-burndown.</p></div>
+    </div>
+  </section>
+
+  <section id="forecast">
+    <div class="sec-head"><h2>החיזוי — on-track / off-track</h2></div>
+    <figure class="shot"><img src="https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/sprint-velocity/assets/forecast.png" alt="חיזוי off-track — Forecast אדום שלא מגיע ל-0" /></figure>
+    <div class="notes">
+      <div class="note"><span class="tag see">מה רואים</span><p>קו ה-<b>Forecast</b> מהיום עד סוף הספרינט — <b>ירוק</b> אם תנחת, <b>אדום</b> אם תפספס (כאן אדום — נשאר מעל 0).</p></div>
+      <div class="note"><span class="tag focus">הדגש</span><p>המסר הוא "בקצב הנוכחי — איפה ננחת", בזמן אמת, בעוד אפשר לתקן.</p></div>
+    </div>
+  </section>
+
+  <footer>SUPER+ · Sprint Velocity — <a href="https://github.com/avi-the-coach/super-agent-skill">super-agent-skill</a></footer>
+</div>
+
+<div id="lb"><img src="" alt="" /></div>
+<script>
+  const lb=document.getElementById('lb'),lbImg=lb.querySelector('img');
+  document.querySelectorAll('.shot img').forEach(img=>img.addEventListener('click',()=>{
+    lbImg.src=img.src;lb.classList.add('on');
+  }));
+  lb.addEventListener('click',()=>lb.classList.remove('on'));
+  addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>

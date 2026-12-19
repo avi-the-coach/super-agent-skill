@@ -99,7 +99,8 @@ description: >-
   זה המקום הראשון לפתוח.
 
 **כלים:** `super-gantt` (ניתוח ובקרת פרויקטים ויזואלי) · `super-vttm` (Value Time To
-Market — זרימת-ערך, אספקה-מול-תכנון, חיזוי) · `super-dim-view` (תצוגה רב-ממדית).
+Market — זרימת-ערך, אספקה-מול-תכנון, חיזוי) · `sprint-velocity` (burndown וחיזוי-velocity
+תוך-ספרינטי) · `super-dim-view` (תצוגה רב-ממדית).
 
 ---
 
