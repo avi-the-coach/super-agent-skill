@@ -34,4 +34,4 @@ Built **one tool at a time** — not all at once. The entry file stays lean; dep
 in the layers. Screenshots come from the live/local SUPER+ widgets.
 
 **Owner:** `msai-po` (part of the overall SUPER+ product; develops & maintains).
-**Promotion:** Avi reviews before anything is pushed.
+**Promotion:** the owner reviews before anything is pushed.
