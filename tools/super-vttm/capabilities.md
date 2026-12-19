@@ -8,7 +8,7 @@
 אל תניח "הסתיים"). זהו מדד-זרימה: כמה זמן לוקח לערך להגיע לשוק. הכלי מנתח את
 **אוכלוסיית הפילטר** של הדשבורד (לא את כל הלוח).
 
-![סקירת הדשבורד של Super VTTM](assets/overview.png)
+![סקירת הדשבורד של Super VTTM](https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/overview.png)
 
 ---
 
@@ -24,7 +24,7 @@
 
 > ה-min/median/avg/max של ה-VTTM עצמו **אינם** כאן — הם בקוביות-המדדים (§2).
 
-![שורת KPIs — התפלגות אספקה ותכנון](assets/kpi-row.png)
+![שורת KPIs — התפלגות אספקה ותכנון](https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/kpi-row.png)
 
 ## 2. קוביות מדדי-VTTM המפורטות
 
@@ -40,7 +40,7 @@
 (עד +100%) ולכווץ את השכנות (עד −20% כל אחת, בקסקייד). כפתור-ריסט מחזיר לרוחב שווה.
 שימושי כששם ארוך נחתך ורוצים לחשוף אותו. הסידור לא נשמר — רענון מחזיר לברירת-המחדל.
 
-![קוביות מדדי VTTM — מינימום/חציון/ממוצע/מקסימום עם הפריט שמאחוריהם](assets/metric-cubes.png)
+![קוביות מדדי VTTM — מינימום/חציון/ממוצע/מקסימום עם הפריט שמאחוריהם](https://raw.githubusercontent.com/avi-the-coach/super-agent-skill/main/tools/super-vttm/assets/metric-cubes.png)
 
 ## 3. גרפי זרימת-הערך (Value Delivery)
 
