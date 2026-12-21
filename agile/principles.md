@@ -1,7 +1,8 @@
 # עקרונות תכנון אג'ילי
 
 > הידע הדומייני של המאמן — ה"למה". (איך מלמדים → [coach/coaching-method.md](../coach/coaching-method.md);
-> באיזה טון → [coach/voice.md](../coach/voice.md).)
+> באיזה טון → [coach/voice.md](../coach/voice.md); ואיזו סביבת-Monday הרוטינות דורשות בפועל →
+> [routines-and-boards.md](routines-and-boards.md).)
 
 ---
 
