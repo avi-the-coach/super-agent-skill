@@ -38,6 +38,9 @@
 - `filterColumnIds` (עד 5, רשימות-סגורות; `[0]` = מימד-הקיבוץ של הטבלה) · `detailFieldIds` (עד 4)
 - `idColumnId` · `endedYear` (מספר) · `itemTerm { singular, plural }`
 - `vttmStart { field?, floor? }` · `vttmEnd { field? }` — דריסת-חישוב (ברירת-מחדל: יצירה → כניסה-לסיום)
+- `coachOrgPath` (string) · `coachOrgWrite` (bool) — **מיקום-הידע הארגוני** (ראה [שכבות-ידע](../../coach/private-memory.md)).
+  כלול אותו **רק אם המשתמש מסר לך path ארגוני**; `coachOrgWrite:true` רק אם ביקש שתורשה לכתוב. זהו ה**ארגוני**
+  (משותף, נשמר בשרת). ה**פרטי** נשמר בדפדפן של המשתמש ו**אינו חלק מ-settings.json** — אל תכלול אותו כאן.
 
 **דוגמה:**
 ```json
