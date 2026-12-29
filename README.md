@@ -26,6 +26,7 @@ The coach wears three hats as one identity:
 | `tools/super-gantt/` | Visual project analysis & control. Per-function mastery + screenshots. |
 | `tools/super-vttm/` | Value Time To Market: value flow, delivery-vs-plan, forecast. |
 | `tools/super-dim-view/` | Multi-dimensional view. |
+| `tools/sprint-velocity/` | Sprint burndown & velocity — in-sprint forecast. |
 | `assets/` | Shared screenshots. Each tool also has its own `assets/`. |
 
 The entry file stays lean; depth lives in the layers. Screenshots come from the
