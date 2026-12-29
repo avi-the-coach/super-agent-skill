@@ -38,9 +38,6 @@
 - `filterColumnIds` (עד 5, רשימות-סגורות; `[0]` = מימד-הקיבוץ של הטבלה) · `detailFieldIds` (עד 4)
 - `idColumnId` · `endedYear` (מספר) · `itemTerm { singular, plural }`
 - `vttmStart { field?, floor? }` · `vttmEnd { field? }` — דריסת-חישוב (ברירת-מחדל: יצירה → כניסה-לסיום)
-- *(שדות מיקום-הידע הארגוני ב-settings — `coachOrgPath` / `coachOrgWrite` — יתווספו כאן כשהגרסה החיה
-  של הווידג'ט תתמוך בהם, כדי לא לשבור ייבוא-הגדרות. עד אז המשתמש מוסר path ארגוני בשיחה; השכבה הפרטית
-  נשמרת בדפדפן ואינה חלק מ-settings.json. ראה [שכבות-ידע](../../coach/private-memory.md).)*
 
 **דוגמה:**
 ```json
