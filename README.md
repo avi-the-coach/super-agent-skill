@@ -18,20 +18,15 @@ The coach wears three hats as one identity:
 
 ## Structure
 
-| Path | What it holds | Status |
-|---|---|---|
-| `SKILL.md` | The entry file — identity activation. Lean by design. | ✅ live |
-| `coach/` | *How* to coach: stance, method, running a coaching conversation. | 🔜 stub |
-| `agile/` | Agile-planning principles. | 🔜 stub |
-| `tools/super-gantt/` | Visual project analysis & control. Per-function mastery + screenshots. | 🔜 stub |
-| `tools/super-vttm/` | Value Time To Market: value flow, delivery-vs-plan, forecast. | 🔜 stub |
-| `tools/super-dim-view/` | Multi-dimensional view. | 🔜 stub |
-| `assets/` | Shared screenshots. Each tool also has its own `assets/`. | — |
+| Path | What it holds |
+|---|---|
+| `SKILL.md` | The entry file — identity activation. Lean by design. |
+| `coach/` | *How* to coach: stance, voice, method, assessment, leaders, knowledge-layers. |
+| `agile/` | Agile-planning principles, concepts, and operating models. |
+| `tools/super-gantt/` | Visual project analysis & control. Per-function mastery + screenshots. |
+| `tools/super-vttm/` | Value Time To Market: value flow, delivery-vs-plan, forecast. |
+| `tools/super-dim-view/` | Multi-dimensional view. |
+| `assets/` | Shared screenshots. Each tool also has its own `assets/`. |
 
-## Building it
-
-Built **one tool at a time** — not all at once. The entry file stays lean; depth lives
-in the layers. Screenshots come from the live/local SUPER+ widgets.
-
-**Owner:** `msai-po` (part of the overall SUPER+ product; develops & maintains).
-**Promotion:** the owner reviews before anything is pushed.
+The entry file stays lean; depth lives in the layers. Screenshots come from the
+SUPER+ widgets.
